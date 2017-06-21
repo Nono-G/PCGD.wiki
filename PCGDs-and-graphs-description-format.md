@@ -1,4 +1,4 @@
-The PCGDs and graphs must be described in a specific format described below. For concrete examples see the files `examples/graph` and `examples/pcgd`
+The PCGDs and graphs must be described in a specific format described below. This is not the JSON format used by the visualizer, which is uncomfortable for human reading and writing). For concrete examples see the files `examples/graph` and `examples/pcgd`
 ***
 - Line jumps are separators,
 - Any white space (including tabs) (on the same line) is optional, and you can put as much as you want of it anywhere,

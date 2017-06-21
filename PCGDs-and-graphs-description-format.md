@@ -78,3 +78,34 @@ Attachment maps are described this way. It must be a bijection over the semi edg
 		:endcycle
 	:enddynamic
 A dynamic is described on the same principle. You can make cycles as long as you want (but the number of parts and attachments must be the same) and put as many cycles as you want in a PCGD.
+***
+    dynamic:
+        cycle:
+            parts:
+                subgraph:
+                    v:  x(0)
+                    s:  x:0
+                :endsubgraph
+                subgraph:
+                    v:  fresh1(7) //    <---------
+                    v:  fresh2(19)
+                    v:  x(2)
+    
+                    s: fresh1:0
+    
+                    e:  fresh1:1,x:0
+                    e:  x:1,fresh2:0
+                :endsubgraph
+            :endparts
+            attachments:
+                map:
+                    (x:0)(fresh1:0)
+                :endmap
+                map:
+                    (fresh1:0)(x:0)
+                :endmap
+            :endattachments
+        :endcycle
+    :enddynamic
+
+To create some new vertices, use a vertex whose name contains `fresh`. This is a keyword and MUST NOT be used for any other purpose. The rest of the name is used to make difference between several new (fresh) vertices but will not have consequences on how the vertex will be named in the output graph. To assure that we can produce fresh names, the special suffix `newVertex` is used. This is also a keyword and MUST NOT be used in graph descriptions. Both keywords can easily be changed in the `Graph` class if needed.

@@ -1,3 +1,11 @@
+
+### Clone it all
+
+    sudo apt-get install git
+    cd \~
+    mkdir git
+    git clone ...git
+
 ### Install nodejs
 
 You need version 6+. On ubuntu this may be tricky. 
@@ -12,3 +20,11 @@ You can now test the visualizer:
     ./v
 
 should give an error about `graph0` missing. 
+
+### Compile the java
+
+The easiest is to open the projet in Eclipse (e.g. eclipse-neon) via `new Java project...`, `Location: ~/git/PCGD` and then run it. 
+
+Finally, place yourself in `~/git/PCGD` and follow running instructions. 
+
+
